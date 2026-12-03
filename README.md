@@ -66,7 +66,7 @@ The global database management system (DBMS) and transactional storage engine ma
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub Stars (descending).*
+*Sorted by GitHub_Stars (descending).*
 
 - **[DuckDB](https://github.com/duckdb/duckdb)** [![Stars](https://img.shields.io/github/stars/duckdb/duckdb?style=social&color=white)](https://github.com/duckdb/duckdb/stargazers)  
   In-process analytical SQL database featuring an ACID-compliant, MVCC-backed block storage manager with Adaptive Radix Trees (ART).
